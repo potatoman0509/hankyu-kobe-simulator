@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.font-mono-num {
+  font-family: 'Noto Sans Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for DADS side panels */
+.dads-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.dads-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dads-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 148, 151, 0.45);
+  border-radius: 4px;
+}
+.dads-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(148, 148, 151, 0.7);
+}
